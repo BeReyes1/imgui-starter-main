@@ -1,0 +1,10 @@
+^C:\USERS\SUPER\ONEDRIVE\PICTURES\C++CODE\IMGUI-STARTER-MAIN\IMGUI-STARTER-MAIN\BUILD\CMAKEFILES\116A0EFD2A619F3B7981F4C72116EA0E\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Super/OneDrive/Pictures/C++Code/imgui-starter-main/imgui-starter-main -BC:/Users/Super/OneDrive/Pictures/C++Code/imgui-starter-main/imgui-starter-main/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Super/OneDrive/Pictures/C++Code/imgui-starter-main/imgui-starter-main/build/tictactoe.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
