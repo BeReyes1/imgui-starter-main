@@ -1,10 +1,7 @@
 # imgui-starter
 
-Using the provided code provided here you have a base Dear IMGUI project for Windows and macOS. There is a basic CMakefile in this project that includes the necessary files to create an application that brings up just a basic screen.
+I took the approach to write all of the code in logger.cpp. I used the instructor's idea of using a singleton. Instead of doing LogInfo and LogGameEvent which is  seperating all of it out, I decided to just do one function. You pass in the message, log level type, and if a game event. This makes it easier as it is one function. 
 
-You must add a logging system to this code that you will be using THROUGHOUT the quarter. This logging system should do two things.
+I had to refactor a few times such as creating the LogEntry struct and making a CreateLogMessage() function. I initially wrote it so that all of the message was constructed in LogMessage(). I changed this as I needed to change the color of the message so I moved it into a struct. When I realized I needed to save to a file, this also needed the CreateLogMessage() function which would read the struct and be used for printing to console and writing to file. 
 
-It should be able to log to a Dear IMGUI debug console
-It should also log its output to a file.
-
-For the submission, make a branch of this repo and submit a new GitHub URL
+I worked in Windows.

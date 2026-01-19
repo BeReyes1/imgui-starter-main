@@ -1,5 +1,6 @@
 #include "Application.h"
 #include "imgui/imgui.h"
+#include "logger.h"
 
 namespace ClassGame {
         //
@@ -12,10 +13,10 @@ namespace ClassGame {
         //
         void GameStartUp() 
         {
-            // Initialize logging system
-//            Logger& logger = Logger::GetInstance();
-//            logger.LogInfo("Game started successfully");
-//            logger.LogGameEvent("Application initialized");
+            
+            Logger& logger = Logger::GetInstance();
+            logger.LogMessage("Game started successfully", LogLevel::INFO, false);
+            logger.LogMessage("Application initialized", LogLevel::INFO, true);
         }
 
         //
@@ -24,6 +25,9 @@ namespace ClassGame {
         //
         void RenderGame() 
         {
+
+            Logger :: GetInstance(). RenderLogWindow();
+
             ImGui::DockSpaceOverViewport();
             ImGui::ShowDemoWindow();
 

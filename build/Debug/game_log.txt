@@ -1,0 +1,5 @@
+[14:51:09.292] [INFO] Game started successfully
+[14:51:09.293] [INFO] [GAME] Application initialized
+[14:51:10.900] [INFO] This is a test info message
+[14:51:11.518] [WARNING] This is a test warning message
+[14:51:12.018] [ERROR] This is a test error message
